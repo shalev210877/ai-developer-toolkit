@@ -1,0 +1,12 @@
+<svg width="1280" height="640" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e1b4b"/>
+    </linearGradient>
+    <text x="50%" y="30%" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="72" font-weight="900" fill="#c084fc">NEXUSFORGE</text>
+    <text x="50%" y="50%" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="36" fill="#e2e8f0">AI Developer Workflows That Ship</text>
+    <text x="50%" y="60%" text-anchor="middle" font-family="Segoe UI, system-ui, -apple-system, sans-serif" font-size="24" fill="#94a3b8">50+ Prompt Templates 15 Automation Scripts Free & Open Source</text>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bgGrad)"/>
+</svg>

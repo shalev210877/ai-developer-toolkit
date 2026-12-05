@@ -9,8 +9,10 @@ Welcome to **NexusForge**—a curated, open-source collection of high-performanc
 1. **AI Prompt Engineering Masterclass & Templates**
    - Production-ready prompt structures for code generation, debugging, refactoring, and documentation.
    - Context-window optimization templates.
+   - [**Get the Compiled Pack on Gumroad (Free / Tip)**](https://shalevraha.gumroad.com/l/u1xsbk)
 2. **Developer Automation Scripts**
    - Lightweight Bash/Python utility scripts for rapid project scaffolding, environment checks, and git hygiene.
+   - [**Get the Scripts Pack on Gumroad (Free / Tip)**](https://shalevraha.gumroad.com)
 3. **Productivity Boilerplates**
    - Clean, minimal configuration templates for modern web and AI-driven apps.
 
@@ -21,7 +23,7 @@ Welcome to **NexusForge**—a curated, open-source collection of high-performanc
 Clone this repository or download the latest release:
 
 ```bash
-git clone https://github.com/nexusforge/ai-developer-toolkit.git
+git clone https://github.com/shalev210877/ai-developer-toolkit.git
 cd ai-developer-toolkit
 ```
 
